@@ -2,7 +2,7 @@
 
 Personal portfolio of Mubdiul Hossain, a machine learning engineer.
 
-**Live site:** https://mubdiul.github.io
+**Live site:** https://mubdiulhossain.github.io
 
 ## About
 

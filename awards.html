@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awards | Mubdiul Hossain</title>
+<meta name="description" content="Awards and recognition received by Mubdiul Hossain, machine learning engineer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232f4bd0'/%3E%3Cpath d='M12 48V16l20 24 20-24v32' fill='none' stroke='white' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f2f5f7;
+  --ink: #14212e;
+  --muted: #55677a;
+  --line: #d3dde5;
+  --accent: #2f4bd0;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1620;
+    --ink: #e8eef3;
+    --muted: #9aabbb;
+    --line: #243445;
+    --accent: #86a8ff;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+h1, h2 { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-weight: 600; margin: 0; line-height: 1.15; }
+
+.wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding: 1.5rem 0; }
+.top a { color: var(--ink); text-decoration: none; }
+.top nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+.top nav a { color: var(--muted); }
+.top nav a:hover { color: var(--ink); text-decoration: underline; }
+.top nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; }
+.brand { font-weight: 600; }
+
+h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); letter-spacing: -0.02em; padding-top: 3rem; }
+.intro { margin: .75rem 0 3rem; color: var(--muted); max-width: 34rem; }
+
+.lane { list-style: none; margin: 0 0 0 .5rem; padding: 0; border-left: 2px solid var(--line); }
+.moment { position: relative; padding: 0 0 3.5rem 2rem; }
+.moment:last-child { padding-bottom: 1rem; }
+.moment::before {
+  content: ""; position: absolute; left: -.45rem; top: .5rem;
+  width: .8rem; height: .8rem; border-radius: 50%;
+  background: var(--bg); border: 2px solid var(--accent);
+}
+.when { margin: 0; color: var(--muted); }
+.moment h2 { font-size: 1.6rem; margin-top: .15rem; }
+.where { margin: .35rem 0 0; color: var(--muted); }
+.note { margin: .75rem 0 0; max-width: 36rem; }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1rem; margin-top: 1.5rem; align-items: start; }
+.gallery figure { margin: 0; }
+.gallery img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+.gallery .photo img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center 25%; }
+.gallery figcaption { margin-top: .4rem; color: var(--muted); font-size: .95rem; }
+
+footer { margin-top: 2rem; padding: 2.5rem 0 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html">Mubdiul Hossain</a>
+    <nav aria-label="Sections">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#writing">Publications</a>
+      <a href="awards.html" aria-current="page">Awards</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Awards</h1>
+    <p class="intro">The awards and the moments behind them, in order.</p>
+    <ol class="lane">
+      <li class="moment">
+        <p class="when">November 2022</p>
+        <h2>Best Paper Award</h2>
+        <p class="where">IEEE International Conference on Computing (ICOCO)</p>
+        <div class="gallery">
+          <figure><a href="assets/awards/best_paper.jpg"><img src="assets/awards/best_paper.jpg" alt="Best Paper Award certificate, ICOCO, November 2022" loading="lazy"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/icoco-1.jpg"><img src="assets/awards/photos/icoco-1.jpg" alt="Photo from ICOCO 2022" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/icoco-2.jpg"><img src="assets/awards/photos/icoco-2.jpg" alt="Photo from ICOCO 2022" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/icoco-3.jpg"><img src="assets/awards/photos/icoco-3.jpg" alt="Photo from ICOCO 2022" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+        </div>
+      </li>
+      <li class="moment">
+        <p class="when">March 2023</p>
+        <h2>Gold Award and Outstanding Innovation Award</h2>
+        <p class="where">Malaysia Technology Expo (MTE)</p>
+        <div class="gallery">
+          <figure><a href="assets/awards/MTE_gold_award.jpg"><img src="assets/awards/MTE_gold_award.jpg" alt="MTE Gold Award certificate, March 2023" loading="lazy"></a><figcaption>Gold Award</figcaption></figure>
+          <figure><a href="assets/awards/MTE_Outstading_award.jpg"><img src="assets/awards/MTE_Outstading_award.jpg" alt="MTE Outstanding Innovation Award certificate, March 2023" loading="lazy"></a><figcaption>Outstanding Innovation Award</figcaption></figure>
+          <figure class="photo"><a href="assets/awards/photos/mte-1.jpg"><img src="assets/awards/photos/mte-1.jpg" alt="Photo from MTE 2023" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/mte-2.jpg"><img src="assets/awards/photos/mte-2.jpg" alt="Photo from MTE 2023" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/mte-3.jpg"><img src="assets/awards/photos/mte-3.jpg" alt="Photo from MTE 2023" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+        </div>
+      </li>
+      <li class="moment">
+        <p class="when">May 2023</p>
+        <h2>Gold Award</h2>
+        <p class="where">International Invention, Innovation &amp; Technology Exhibition (ITEX)</p>
+        <div class="gallery">
+          <figure><a href="assets/awards/itex_gold_award.jpg"><img src="assets/awards/itex_gold_award.jpg" alt="ITEX Gold Award certificate, May 2023" loading="lazy"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/itex-1.jpg"><img src="assets/awards/photos/itex-1.jpg" alt="Photo from ITEX 2023" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/itex-2.jpg"><img src="assets/awards/photos/itex-2.jpg" alt="Photo from ITEX 2023" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/itex-3.jpg"><img src="assets/awards/photos/itex-3.jpg" alt="Photo from ITEX 2023" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+        </div>
+      </li>
+      <li class="moment">
+        <p class="when">January 2024</p>
+        <h2>AI for Everyone opening ceremony</h2>
+        <p class="where">Intel and Ministry of Economics, Malaysia</p>
+        <p class="note">Invited to showcase mRIA and its impact in medical AI. The ceremony was officiated by Malaysia’s Prime Minister.</p>
+        <div class="gallery">
+          <figure><a href="assets/awards/AI_untuk_rakyat.jpg"><img src="assets/awards/AI_untuk_rakyat.jpg" alt="AI for Everyone opening ceremony, January 2024" loading="lazy"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/ai-for-everyone-1.jpg"><img src="assets/awards/photos/ai-for-everyone-1.jpg" alt="Photo from the AI for Everyone opening ceremony" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/ai-for-everyone-2.jpg"><img src="assets/awards/photos/ai-for-everyone-2.jpg" alt="Photo from the AI for Everyone opening ceremony" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+          <figure class="photo"><a href="assets/awards/photos/ai-for-everyone-3.jpg"><img src="assets/awards/photos/ai-for-everyone-3.jpg" alt="Photo from the AI for Everyone opening ceremony" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+        </div>
+      </li>
+    </ol>
+  </main>
+
+  <footer>© 2026 Mubdiul Hossain</footer>
+</div>
+</body>
+</html>

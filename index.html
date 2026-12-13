@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mubdiul Hossain | Machine Learning Engineer</title>
+<meta name="description" content="Portfolio of Mubdiul Hossain, a machine learning engineer: model development, data pipelines, and on-device deployment.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232f4bd0'/%3E%3Cpath d='M12 48V16l20 24 20-24v32' fill='none' stroke='white' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f2f5f7;
+  --ink: #14212e;
+  --muted: #55677a;
+  --line: #d3dde5;
+  --accent: #2f4bd0;
+  --train: #8a9bad;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1620;
+    --ink: #e8eef3;
+    --muted: #9aabbb;
+    --line: #243445;
+    --accent: #86a8ff;
+    --train: #5b6e82;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3 { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-weight: 600; margin: 0; line-height: 1.15; }
+
+.wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem; }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding: 1.5rem 0; }
+.top a { color: var(--ink); text-decoration: none; }
+.top nav { display: flex; gap: 1.5rem; }
+.top nav a { color: var(--muted); }
+.top nav a:hover { color: var(--ink); text-decoration: underline; }
+.brand { font-weight: 600; }
+
+.hero { padding: 4.5rem 0 3.5rem; }
+.hero h1 { font-size: clamp(2.8rem, 8vw, 5rem); letter-spacing: -0.025em; }
+.role { margin: .75rem 0 0; font-size: 1.35rem; color: var(--muted); }
+.lede { max-width: 36rem; margin: 1.75rem 0 0; font-size: 1.2rem; }
+.links { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; margin: 1.75rem 0 0; padding: 0; list-style: none; font-weight: 600; }
+.curve { display: block; width: 100%; max-width: 38rem; height: auto; margin-top: 3rem; overflow: visible; }
+.curve path { fill: none; stroke-width: 2.5; stroke-linecap: round; }
+.curve .axis { stroke: var(--line); stroke-width: 1.5; }
+.curve .train { stroke: var(--train); }
+.curve .val { stroke: var(--accent); }
+@media (prefers-reduced-motion: no-preference) {
+  .curve .train, .curve .val { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2.4s ease-out .3s forwards; }
+  .curve .val { animation-delay: .7s; }
+}
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+section { padding: 3rem 0; border-top: 1px solid var(--line); }
+section h2 { font-size: 1.75rem; margin-bottom: 1.75rem; }
+
+.projects, .plain { list-style: none; margin: 0; padding: 0; }
+.projects li { display: grid; gap: .35rem 3rem; padding: 1.5rem 0; border-top: 1px solid var(--line); }
+.projects li:first-child { border-top: 0; padding-top: 0; }
+.projects h3 { font-size: 1.25rem; }
+.projects h3 a { color: var(--ink); }
+.projects h3 a:hover { color: var(--accent); }
+.kind { margin: .25rem 0 0; color: var(--muted); font-size: .95rem; }
+.projects p { margin: 0; max-width: 40rem; }
+@media (min-width: 46rem) { .projects li { grid-template-columns: 16rem 1fr; } }
+
+.plain li { padding: .6rem 0; max-width: 44rem; }
+.plain .where { display: block; color: var(--muted); font-size: .95rem; }
+
+dl { margin: 0; display: grid; gap: .5rem 3rem; }
+dt { font-weight: 600; }
+dd { margin: 0 0 .75rem; color: var(--muted); max-width: 40rem; }
+@media (min-width: 46rem) { dl { grid-template-columns: 16rem 1fr; } dd { margin: 0; } }
+
+footer { padding: 2.5rem 0 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top">Mubdiul Hossain</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#writing">Publications</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <h1>Mubdiul Hossain</h1>
+      <p class="role">Machine learning engineer</p>
+      <p class="lede">Builds models that learn from data and makes them work in real products. Author of 3 Scopus-indexed papers and winner of 4 international awards in applied AI.</p>
+      <ul class="links">
+        <li><a href="https://github.com/mubdiulhossain">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/mubdiul/">LinkedIn</a></li>
+        <li><a href="mailto:hossainmubdiul@gmail.com">Email</a></li>
+      </ul>
+      <svg class="curve" viewBox="0 0 600 140" aria-hidden="true" focusable="false">
+        <path class="axis" d="M0 138 H600"/>
+        <path class="train" pathLength="1" d="M0 18 C40 20 70 70 120 92 S230 112 330 120 S500 126 600 128"/>
+        <path class="val" pathLength="1" d="M0 16 C40 18 80 62 130 84 S240 100 330 106 S500 110 600 107"/>
+      </svg>
+    </div>
+
+    <section id="work">
+      <h2>Work</h2>
+      <ul class="projects">
+        <li>
+          <div>
+            <h3><a href="https://github.com/mubdiulhossain/hand_gesture_classification/">Hand gesture classification</a></h3>
+            <p class="kind">Case study, code not public</p>
+          </div>
+          <p>End-to-end pipeline that recognizes dynamic hand gestures from camera hand tracking. It covers data collection and review tools, model training, and on-device deployment to mobile and embedded devices.</p>
+        </li>
+        <li>
+          <div>
+            <h3><a href="https://github.com/mubdiulhossain/media_ui_control_detector">Media player control detection</a></h3>
+            <p class="kind">Case study, code not public</p>
+          </div>
+          <p>YOLO detector for streaming media controls on desktop, Android, and Apple devices. Trained on 5,000+ automatically collected images across 14 control classes, reaching 98.5% mAP50.</p>
+        </li>
+        <li>
+          <div>
+            <h3><a href="https://github.com/mubdiulhossain/player-analytics-crm-demo">Player analytics CRM</a></h3>
+            <p class="kind">Case study, code not public</p>
+          </div>
+          <p>Laravel backend API that turns game events into business metrics such as player growth, churn rate, and most active hour, returned as JSON for dashboards.</p>
+        </li>
+        <li>
+          <div>
+            <h3><a href="https://github.com/mubdiulhossain/MyRIA_Mobile">mRIA, mobile retinal image analysis</a></h3>
+            <p class="kind">Research demo</p>
+          </div>
+          <p>Award-winning Android app for on-device diabetic retinopathy screening. It runs TensorFlow Lite segmentation and classification models with OpenCV preprocessing.</p>
+        </li>
+        <li>
+          <div>
+            <h3><a href="https://github.com/mubdiulhossain/RBV_OD_and_DR_Multiclass_Segmentation">Retinal image segmentation research</a></h3>
+            <p class="kind">Research</p>
+          </div>
+          <p>The workspace behind mRIA: retinal blood vessel segmentation with B-COSFIRE and Frangi filters, optic disc localization, and multi-class lesion segmentation with a ResNet50-UNet, validated on public datasets.</p>
+        </li>
+        <li>
+          <div>
+            <h3><a href="https://github.com/mubdiulhossain/FundusClassifier">FundusClassifier</a></h3>
+            <p class="kind">Research</p>
+          </div>
+          <p>Deep learning classifier that recognizes retinal fundus images, used in mRIA for automatic image capture.</p>
+        </li>
+        <li>
+          <div>
+            <h3><a href="https://github.com/mubdiulhossain/ai-technical-tasks">AI technical tasks</a></h3>
+            <p class="kind">Exploratory</p>
+          </div>
+          <p>Six small exercises on synthetic data: embeddings and similarity search, intent classification, lead scoring with XGBoost, prompting a small local language model, and a basic retrieval chatbot.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="writing">
+      <h2>Publications and awards</h2>
+      <ul class="plain">
+        <li><a href="https://dx.doi.org/10.30630/joiv.7.3-2.2363">Mobile Implementation of Retinal Image Analysis for Efficient Vessel, Optic Disc, and Lesion Detection</a><span class="where">Journal of Informatics and Visualization, 2023</span></li>
+        <li><a href="https://doi.org/10.1109/ICOCO56118.2022.10031761">Optimized Smartphone-Based Implementation of B-COSFIRE Filter for Retinal Blood Vessel Segmentation</a><span class="where">IEEE International Conference on Computing (ICOCO)</span></li>
+        <li><a href="https://dx.doi.org/10.1109/SITIS57111.2022.00028">Automatic Detection of Retinal Optic Disc using Vessel Inpainting</a><span class="where">IEEE International Conference on Signal Image Technology &amp; Internet-Based Systems (SITIS)</span></li>
+      </ul>
+      <ul class="plain" style="margin-top:1.5rem">
+        <li>Gold Award, International Invention, Innovation &amp; Technology Exhibition (ITEX), 2023</li>
+        <li>Gold Award and Outstanding Innovation Award, Malaysia Technology Expo (MTE), 2023</li>
+        <li>Best Paper Award, IEEE International Conference on Computing (ICOCO), 2022</li>
+        <li>Invited to showcase mRIA at the “AI for Everyone” opening ceremony, Intel and Ministry of Economics, Malaysia, 2024</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <dt>Languages</dt>
+        <dd>Python, C++, C, Java, Kotlin, Dart, PHP, JavaScript, SQL</dd>
+        <dt>Machine learning and vision</dt>
+        <dd>PyTorch, TensorFlow, Keras, Ultralytics YOLO, OpenCV, MediaPipe, Scikit-learn</dd>
+        <dt>Models and methods</dt>
+        <dd>CNNs, ResNet50-UNet, YOLO, temporal convolutional networks, detection, segmentation, classification</dd>
+        <dt>Data</dt>
+        <dd>NumPy, Pandas, Jupyter, Google Colab, Conda</dd>
+        <dt>Deployment</dt>
+        <dd>TensorFlow Lite, ONNX, ONNX Runtime, INT8 quantization, Embedded Linux, Android, iOS, Flutter</dd>
+        <dt>Backend and tools</dt>
+        <dd>Linux, Windows, macOS, Docker, Git, REST APIs, Laravel, PostgreSQL, MySQL</dd>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="plain">
+        <li><a href="mailto:hossainmubdiul@gmail.com">hossainmubdiul@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/mubdiul/">linkedin.com/in/mubdiul</a></li>
+        <li><a href="https://github.com/mubdiulhossain">github.com/mubdiulhossain</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2026 Mubdiul Hossain</footer>
+</div>
+</body>
+</html>

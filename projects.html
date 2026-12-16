@@ -27,9 +27,13 @@
   <main>
     <h1 class="page-title">Projects</h1>
     <div class="panels">
-    <section class="award" id="media-ui">
+    <section class="panel" id="media-ui">
+      <div class="head">
+        <p class="when">Production / Proprietary</p>
+        <h2>Media UI Control Detection</h2>
+      </div>
       <div class="media carousel">
-        <div class="slides" tabindex="0" role="group" aria-label="Images for Media player control detection"><figure style="--src:url('assets/projects/media-ui-1.jpg')"><img src="assets/projects/media-ui-1.jpg" alt="Media player control detection, image 1"></figure><figure style="--src:url('assets/projects/media-ui-2.jpg')"><img src="assets/projects/media-ui-2.jpg" alt="Media player control detection, image 2"></figure><figure style="--src:url('assets/projects/media-ui-3.jpg')"><img src="assets/projects/media-ui-3.jpg" alt="Media player control detection, image 3"></figure><figure style="--src:url('assets/projects/media-ui-4.jpg')"><img src="assets/projects/media-ui-4.jpg" alt="Media player control detection, image 4"></figure></div>
+        <div class="slides" tabindex="0" role="group" aria-label="Images for Media player control detection"><figure style="--src:url('assets/projects/mid_full_screen.jpeg')"><img src="assets/projects/mid_full_screen.jpeg" alt="Media player control detection, image 1"></figure><figure style="--src:url('assets/projects/mid_portrait.jpeg')"><img src="assets/projects/mid_portrait.jpeg" alt="Media player control detection, image 2"></figure><figure style="--src:url('assets/projects/sample_classes.jpeg')"><img src="assets/projects/sample_classes.jpeg" alt="Media player control detection, image 3"></figure><figure style="--src:url('assets/projects/media-ui-4.jpg')"><img src="assets/projects/media-ui-4.jpg" alt="Media player control detection, image 4"></figure></div>
         <button class="prev" type="button" aria-label="Previous image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="next" type="button" aria-label="Next image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         <div class="controls" hidden>
@@ -38,16 +42,19 @@
         </div>
       </div>
       <div class="text">
-        <p class="when">Case study, code not public</p>
-        <h2>Media player control detection</h2>
-        <p class="note">YOLO detector for streaming media controls on desktop, Android, and Apple devices. Trained on 5,000+ automatically collected images across 14 control classes, reaching 98.5% mAP50, with a live testing app that maps detections to keyboard actions.</p>
+        <p class="note">A custom-trained YOLO model that detects media controls on a live player interface, so an external remote can operate them hands-free, which is what the company’s product is designed to do. It finds the most commonly used controls, such as play, pause, next, volume, full screen, like, dislike, skip ad, captions, and the seek bar. Many of these have no built-in remote (HID) support, so locating them on screen is what makes them controllable.</p>
+        <p class="note">The model learns the icons, positions, and functions of these controls, so it works across different devices and streaming platforms. It was trained with edge devices in mind and predicts icons in under 100 ms. Trained on 5,000+ images across 14 control classes, it reaches 98.5% mAP50 and 89.3% mAP50-95.</p>
         <p class="stack">Python, PyTorch, Ultralytics YOLO, ONNX, TFLite, OpenCV</p>
         <p class="cta"><a target="_blank" rel="noopener" href="https://github.com/mubdiulhossain/media_ui_control_detector">Read the case study</a></p>
       </div>
     </section>
-    <section class="award" id="gesture">
+    <section class="panel" id="gesture">
+      <div class="head">
+        <p class="when">Production / Proprietary</p>
+        <h2>Dynamic Hand Gesture Classification</h2>
+      </div>
       <div class="media carousel">
-        <div class="slides" tabindex="0" role="group" aria-label="Images for Hand gesture classification"><figure style="--src:url('assets/projects/gesture-1.jpg')"><img src="assets/projects/gesture-1.jpg" alt="Hand gesture classification, image 1"></figure><figure style="--src:url('assets/projects/gesture-2.jpg')"><img src="assets/projects/gesture-2.jpg" alt="Hand gesture classification, image 2"></figure><figure style="--src:url('assets/projects/gesture-3.jpg')"><img src="assets/projects/gesture-3.jpg" alt="Hand gesture classification, image 3"></figure><figure style="--src:url('assets/projects/gesture-4.jpg')"><img src="assets/projects/gesture-4.jpg" alt="Hand gesture classification, image 4"></figure></div>
+        <div class="slides" tabindex="0" role="group" aria-label="Images for Hand gesture classification"><figure style="--src:url('https://raw.githubusercontent.com/mubdiulhossain/hand_gesture_classification/refs/heads/main/assets/demo_preview.gif')"><img src="https://raw.githubusercontent.com/mubdiulhossain/hand_gesture_classification/refs/heads/main/assets/demo_preview.gif" alt="Hand gesture classification, image 1"></figure><figure style="--src:url('assets/projects/gesture-2.jpg')"><img src="assets/projects/gesture-2.jpg" alt="Hand gesture classification, image 2"></figure><figure style="--src:url('assets/projects/gesture-3.jpg')"><img src="assets/projects/gesture-3.jpg" alt="Hand gesture classification, image 3"></figure><figure style="--src:url('assets/projects/gesture-4.jpg')"><img src="assets/projects/gesture-4.jpg" alt="Hand gesture classification, image 4"></figure></div>
         <button class="prev" type="button" aria-label="Previous image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="next" type="button" aria-label="Next image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         <div class="controls" hidden>
@@ -56,16 +63,19 @@
         </div>
       </div>
       <div class="text">
-        <p class="when">Case study, code not public</p>
-        <h2>Hand gesture classification</h2>
-        <p class="note">End-to-end pipeline that recognizes dynamic hand gestures from camera hand tracking. It covers data collection and review tools, model training with a finger and motion aware temporal network, and on-device deployment to mobile and embedded devices.</p>
+        <p class="note">A gesture recognition model that lets people control a hardware product hands-free. The product can move along any axis, and the model turns the hand gestures it sees through a camera into movement commands for the device. It also recognizes custom gestures that control the smartphones connected to the hardware, so one set of gestures operates both.</p>
+        <p class="note">The model was trained from scratch on MediaPipe hand-landmark sequences, using 17,900+ curated samples collected and engineered specifically for this project. It is a lightweight temporal network that follows both hand and finger movements, so it recognizes the intent of a gesture whether a user moves the whole hand or only the fingers. It predicts in 2 ms, and the complete pipeline runs on mobile and embedded devices at 10 FPS, reaching 97.44% fold accuracy and 95.4% macro F1.</p>
         <p class="stack">Python, PyTorch, MediaPipe, ONNX, TFLite, Flutter</p>
         <p class="cta"><a target="_blank" rel="noopener" href="https://github.com/mubdiulhossain/hand_gesture_classification/">Read the case study</a></p>
       </div>
     </section>
-    <section class="award" id="player-analytics">
+    <section class="panel" id="player-analytics">
+      <div class="head">
+        <p class="when">Production / Proprietary</p>
+        <h2>Player analytics CRM</h2>
+      </div>
       <div class="media carousel">
-        <div class="slides" tabindex="0" role="group" aria-label="Images for Player analytics CRM"><figure style="--src:url('assets/projects/player-analytics-1.jpg')"><img src="assets/projects/player-analytics-1.jpg" alt="Player analytics CRM, image 1"></figure><figure style="--src:url('assets/projects/player-analytics-2.jpg')"><img src="assets/projects/player-analytics-2.jpg" alt="Player analytics CRM, image 2"></figure><figure style="--src:url('assets/projects/player-analytics-3.jpg')"><img src="assets/projects/player-analytics-3.jpg" alt="Player analytics CRM, image 3"></figure><figure style="--src:url('assets/projects/player-analytics-4.jpg')"><img src="assets/projects/player-analytics-4.jpg" alt="Player analytics CRM, image 4"></figure></div>
+        <div class="slides" tabindex="0" role="group" aria-label="Images for Player analytics CRM"><figure style="--src:url('https://raw.githubusercontent.com/mubdiulhossain/player-analytics-crm-demo/refs/heads/main/assets/overview.png')"><img src="https://raw.githubusercontent.com/mubdiulhossain/player-analytics-crm-demo/refs/heads/main/assets/overview.png" alt="Player analytics CRM, image 1"></figure><figure style="--src:url('https://raw.githubusercontent.com/mubdiulhossain/player-analytics-crm-demo/refs/heads/main/assets/cumulative_figure.png')"><img src="https://raw.githubusercontent.com/mubdiulhossain/player-analytics-crm-demo/refs/heads/main/assets/cumulative_figure.png" alt="Player analytics CRM, image 2"></figure><figure style="--src:url('https://raw.githubusercontent.com/mubdiulhossain/player-analytics-crm-demo/refs/heads/main/assets/new_players_monthly.png')"><img src="https://raw.githubusercontent.com/mubdiulhossain/player-analytics-crm-demo/refs/heads/main/assets/new_players_monthly.png" alt="Player analytics CRM, image 3"></figure><figure style="--src:url('https://raw.githubusercontent.com/mubdiulhossain/player-analytics-crm-demo/refs/heads/main/assets/monthly_growth.png')"><img src="https://raw.githubusercontent.com/mubdiulhossain/player-analytics-crm-demo/refs/heads/main/assets/monthly_growth.png" alt="Player analytics CRM, image 4"></figure></div>
         <button class="prev" type="button" aria-label="Previous image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="next" type="button" aria-label="Next image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         <div class="controls" hidden>
@@ -74,16 +84,18 @@
         </div>
       </div>
       <div class="text">
-        <p class="when">Case study, code not public</p>
-        <h2>Player analytics CRM</h2>
         <p class="note">Laravel backend API that turns game events into business metrics such as player growth, churn rate, and most active hour, returned as JSON for dashboards. It works with multiple games at once.</p>
         <p class="stack">Laravel, PHP, MySQL, JavaScript</p>
         <p class="cta"><a target="_blank" rel="noopener" href="https://github.com/mubdiulhossain/player-analytics-crm-demo">Read the case study</a></p>
       </div>
     </section>
-    <section class="award" id="mria">
+    <section class="panel" id="mria">
+      <div class="head">
+        <p class="when">Research demo</p>
+        <h2>mRIA, mobile retinal image analysis</h2>
+      </div>
       <div class="media carousel">
-        <div class="slides" tabindex="0" role="group" aria-label="Images for mRIA, mobile retinal image analysis"><figure style="--src:url('assets/projects/mria-1.jpg')"><img src="assets/projects/mria-1.jpg" alt="mRIA, mobile retinal image analysis, image 1"></figure><figure style="--src:url('assets/projects/mria-2.jpg')"><img src="assets/projects/mria-2.jpg" alt="mRIA, mobile retinal image analysis, image 2"></figure><figure style="--src:url('assets/projects/mria-3.jpg')"><img src="assets/projects/mria-3.jpg" alt="mRIA, mobile retinal image analysis, image 3"></figure><figure style="--src:url('assets/projects/mria-4.jpg')"><img src="assets/projects/mria-4.jpg" alt="mRIA, mobile retinal image analysis, image 4"></figure></div>
+        <div class="slides" tabindex="0" role="group" aria-label="Images for mRIA, mobile retinal image analysis"><figure style="--src:url('https://raw.githubusercontent.com/mubdiulhossain/MyRIA_Mobile/refs/heads/master/assets/screen1.jpg')"><img src="https://raw.githubusercontent.com/mubdiulhossain/MyRIA_Mobile/refs/heads/master/assets/screen1.jpg" alt="mRIA, mobile retinal image analysis, image 1"></figure><figure style="--src:url('https://raw.githubusercontent.com/mubdiulhossain/MyRIA_Mobile/refs/heads/master/assets/screen2.jpg')"><img src="https://raw.githubusercontent.com/mubdiulhossain/MyRIA_Mobile/refs/heads/master/assets/screen2.jpg" alt="mRIA, mobile retinal image analysis, image 2"></figure><figure style="--src:url('https://raw.githubusercontent.com/mubdiulhossain/MyRIA_Mobile/refs/heads/master/assets/screen3.jpg')"><img src="https://raw.githubusercontent.com/mubdiulhossain/MyRIA_Mobile/refs/heads/master/assets/screen3.jpg" alt="mRIA, mobile retinal image analysis, image 3"></figure><figure style="--src:url('https://raw.githubusercontent.com/mubdiulhossain/MyRIA_Mobile/refs/heads/master/assets/screen4.jpg')"><img src="https://raw.githubusercontent.com/mubdiulhossain/MyRIA_Mobile/refs/heads/master/assets/screen4.jpg" alt="mRIA, mobile retinal image analysis, image 4"></figure></div>
         <button class="prev" type="button" aria-label="Previous image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="next" type="button" aria-label="Next image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         <div class="controls" hidden>
@@ -92,14 +104,16 @@
         </div>
       </div>
       <div class="text">
-        <p class="when">Research demo</p>
-        <h2>mRIA, mobile retinal image analysis</h2>
         <p class="note">Award-winning Android app for on-device diabetic retinopathy screening. It runs TensorFlow Lite segmentation and classification models with OpenCV preprocessing, bringing vessel, optic disc, and lesion analysis to a phone.</p>
         <p class="stack">Kotlin, Java, TensorFlow Lite, OpenCV, Chaquopy</p>
         <p class="cta"><a target="_blank" rel="noopener" href="https://github.com/mubdiulhossain/MyRIA_Mobile">View on GitHub</a></p>
       </div>
     </section>
-    <section class="award" id="retinal-research">
+    <section class="panel" id="retinal-research">
+      <div class="head">
+        <p class="when">Research</p>
+        <h2>Retinal image segmentation research</h2>
+      </div>
       <div class="media carousel">
         <div class="slides" tabindex="0" role="group" aria-label="Images for Retinal image segmentation research"><figure style="--src:url('assets/projects/retinal-research-1.jpg')"><img src="assets/projects/retinal-research-1.jpg" alt="Retinal image segmentation research, image 1"></figure><figure style="--src:url('assets/projects/retinal-research-2.jpg')"><img src="assets/projects/retinal-research-2.jpg" alt="Retinal image segmentation research, image 2"></figure><figure style="--src:url('assets/projects/retinal-research-3.jpg')"><img src="assets/projects/retinal-research-3.jpg" alt="Retinal image segmentation research, image 3"></figure><figure style="--src:url('assets/projects/retinal-research-4.jpg')"><img src="assets/projects/retinal-research-4.jpg" alt="Retinal image segmentation research, image 4"></figure></div>
         <button class="prev" type="button" aria-label="Previous image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -110,14 +124,16 @@
         </div>
       </div>
       <div class="text">
-        <p class="when">Research</p>
-        <h2>Retinal image segmentation research</h2>
         <p class="note">The research workspace behind mRIA: retinal blood vessel segmentation with B-COSFIRE and Frangi filters, optic disc localization, and multi-class lesion segmentation with a ResNet50-UNet, validated on public datasets.</p>
         <p class="stack">ResNet50-UNet, B-COSFIRE, Frangi filter</p>
         <p class="cta"><a target="_blank" rel="noopener" href="https://github.com/mubdiulhossain/RBV_OD_and_DR_Multiclass_Segmentation">View on GitHub</a></p>
       </div>
     </section>
-    <section class="award" id="fundus-classifier">
+    <section class="panel" id="fundus-classifier">
+      <div class="head">
+        <p class="when">Research</p>
+        <h2>FundusClassifier</h2>
+      </div>
       <div class="media carousel">
         <div class="slides" tabindex="0" role="group" aria-label="Images for FundusClassifier"><figure style="--src:url('assets/projects/fundus-classifier-1.jpg')"><img src="assets/projects/fundus-classifier-1.jpg" alt="FundusClassifier, image 1"></figure><figure style="--src:url('assets/projects/fundus-classifier-2.jpg')"><img src="assets/projects/fundus-classifier-2.jpg" alt="FundusClassifier, image 2"></figure><figure style="--src:url('assets/projects/fundus-classifier-3.jpg')"><img src="assets/projects/fundus-classifier-3.jpg" alt="FundusClassifier, image 3"></figure><figure style="--src:url('assets/projects/fundus-classifier-4.jpg')"><img src="assets/projects/fundus-classifier-4.jpg" alt="FundusClassifier, image 4"></figure></div>
         <button class="prev" type="button" aria-label="Previous image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -128,13 +144,15 @@
         </div>
       </div>
       <div class="text">
-        <p class="when">Research</p>
-        <h2>FundusClassifier</h2>
         <p class="note">Deep learning classifier trained to recognize retinal fundus images, used in mRIA for automatic image capture.</p>
         <p class="cta"><a target="_blank" rel="noopener" href="https://github.com/mubdiulhossain/FundusClassifier">View on GitHub</a></p>
       </div>
     </section>
-    <section class="award" id="ai-tasks">
+    <section class="panel" id="ai-tasks">
+      <div class="head">
+        <p class="when">Exploratory</p>
+        <h2>AI technical tasks</h2>
+      </div>
       <div class="media carousel">
         <div class="slides" tabindex="0" role="group" aria-label="Images for AI technical tasks"><figure style="--src:url('assets/projects/ai-tasks-1.jpg')"><img src="assets/projects/ai-tasks-1.jpg" alt="AI technical tasks, image 1"></figure><figure style="--src:url('assets/projects/ai-tasks-2.jpg')"><img src="assets/projects/ai-tasks-2.jpg" alt="AI technical tasks, image 2"></figure><figure style="--src:url('assets/projects/ai-tasks-3.jpg')"><img src="assets/projects/ai-tasks-3.jpg" alt="AI technical tasks, image 3"></figure><figure style="--src:url('assets/projects/ai-tasks-4.jpg')"><img src="assets/projects/ai-tasks-4.jpg" alt="AI technical tasks, image 4"></figure></div>
         <button class="prev" type="button" aria-label="Previous image" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -145,8 +163,6 @@
         </div>
       </div>
       <div class="text">
-        <p class="when">Exploratory</p>
-        <h2>AI technical tasks</h2>
         <p class="note">Six small exercises on synthetic data: embeddings and similarity search, intent classification, lead scoring with XGBoost, prompting a small local language model, and a basic retrieval chatbot.</p>
         <p class="stack">Sentence-Transformers, XGBoost, llama.cpp, Flask, FAISS</p>
         <p class="cta"><a target="_blank" rel="noopener" href="https://github.com/mubdiulhossain/ai-technical-tasks">View on GitHub</a></p>

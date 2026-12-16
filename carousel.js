@@ -44,7 +44,7 @@
     c.ready = function () {
       var n = count();
       if (n === 0) {
-        var panel = c.closest('.award');
+        var panel = c.closest('.panel');
         if (panel) { panel.classList.add('no-media'); }
         c.remove();
         return;

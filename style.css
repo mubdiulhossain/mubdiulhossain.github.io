@@ -46,18 +46,18 @@ h1, h2 { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-
 
 .page-title { font-size: clamp(2.2rem, 6vw, 3.5rem); letter-spacing: -0.02em; padding: 3rem 0 2.5rem; }
 
-.award {
+.panel {
   display: grid; gap: 2rem 4rem; align-items: center;
   background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
   padding: clamp(1.25rem, 3.5vw, 3rem); margin-bottom: 2rem;
 }
 @media (min-width: 56rem) {
-  .award { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-  .award:nth-child(even) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-  .award:nth-child(even) .media { order: 2; }
+  .panel { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .panel:nth-child(even) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .panel:nth-child(even) .media { order: 2; }
 }
 .when { margin: 0; color: var(--muted); font-size: 1.15rem; }
-.award h2 { font-size: clamp(2rem, 4vw, 3rem); margin-top: .35rem; letter-spacing: -0.015em; }
+.panel h2 { font-size: clamp(2rem, 4vw, 3rem); margin-top: .35rem; letter-spacing: -0.015em; }
 .where { margin: 1.25rem 0 0; font-size: 1.2rem; }
 .note { margin: 1rem 0 0; color: var(--muted); }
 
@@ -112,8 +112,8 @@ h1, h2 { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-
 
 footer { margin-top: 1rem; padding: 2.5rem 0 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
 
-/* project and award panels without images use the full width */
-.award.no-media { grid-template-columns: minmax(0, 1fr); }
+/* panels without images use the full width */
+.panel.no-media { grid-template-columns: minmax(0, 1fr); }
 .no-media .text { max-width: 44rem; }
 .stack { margin: 1rem 0 0; color: var(--muted); }
 .cta { margin: 1.5rem 0 0; font-weight: 600; }
@@ -172,3 +172,6 @@ dd { margin: 0 0 .75rem; color: var(--muted); max-width: 40rem; }
 .plain li { padding: .4rem 0; }
 
 .lede + .lede { margin-top: 1rem; }
+
+/* label and headline span the whole panel */
+.panel .head { grid-column: 1 / -1; }

@@ -10,9 +10,10 @@
     var controls = c.querySelector('.controls');
     var toggle = c.querySelector('.toggle');
     var dotsBox = c.querySelector('.dots');
+    var story = c.classList.contains('story');
     var timer = null, hovering = false, visible = true, stopped = false;
 
-    function count() { return track.querySelectorAll('figure').length; }
+    function count() { return track.children.length; }
     function index() { return Math.round(track.scrollLeft / track.clientWidth); }
 
     function goTo(i) {
@@ -29,7 +30,7 @@
     }
 
     function sync() {
-      var run = !reduce && !stopped && !hovering && visible && !document.hidden && count() > 1;
+      var run = !reduce && !story && !stopped && !hovering && visible && !document.hidden && count() > 1;
       if (run && !timer) { timer = setInterval(function () { goTo(index() + 1); }, INTERVAL); }
       if (!run && timer) { clearInterval(timer); timer = null; }
     }
@@ -50,15 +51,15 @@
         return;
       }
       dotsBox.innerHTML = '';
-      track.querySelectorAll('figure').forEach(function (f, k) {
+      Array.prototype.forEach.call(track.children, function (f, k) {
         var b = document.createElement('button');
         b.type = 'button';
-        b.setAttribute('aria-label', 'Show image ' + (k + 1));
+        b.setAttribute('aria-label', 'Show slide ' + (k + 1));
         b.addEventListener('click', function () { userControl(); goTo(k); });
         dotsBox.appendChild(b);
       });
       prev.hidden = next.hidden = controls.hidden = n < 2;
-      toggle.hidden = reduce;
+      toggle.hidden = reduce || story;
       paintDots();
       sync();
     };
@@ -90,7 +91,11 @@
   // Photos that are not in the folder yet are removed, so only real images appear.
   window.addEventListener('load', function () {
     document.querySelectorAll('.slides img').forEach(function (img) {
-      if (img.naturalWidth === 0) { img.closest('figure').remove(); }
+      if (img.naturalWidth === 0) {
+        var pic = img.closest('.pic');
+        if (pic) { pic.closest('.slide').classList.add('text-only'); pic.remove(); }
+        else { img.closest('figure').remove(); }
+      }
     });
     carousels.forEach(function (c) { c.ready(); });
   });

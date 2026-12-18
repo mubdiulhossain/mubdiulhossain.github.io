@@ -15,7 +15,7 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="index.html">Mubdiul Hossain</a>
+    <a class="brand" href="index.html">Portfolio</a>
     <nav aria-label="Sections">
       <a href="projects.html">Projects</a>
       <a href="awards.html">Publications and awards</a>
@@ -26,9 +26,9 @@
 
   <main id="top">
     <div class="hero">
-      <h1>Mubdiul Hossain</h1>
-      <p class="role">Machine learning engineer</p>
-      <p class="lede">I’m a machine learning engineer. I build models and the pipelines around them: collecting and cleaning data, training and evaluating models, and getting them running on real devices.</p>
+      <h1>Hello! I'm Mubdiul Hossain</h1>
+      <h3 class="lede">Machine Learning Engineer</h3>
+      <p class="lede">I build models and the pipelines around them: data engineering, analaysis, feature engineering, model design, training and evaluating models, and getting them running on real devices.</p>
       <p class="lede">I’ve trained models from scratch and built the tools around them: data collection and review software, live testing apps, and conversion to compact formats that run on phones and embedded boards. Before that, my research in retinal image analysis became an award-winning Android app and three published papers.</p>
       <ul class="links">
         <li><a href="https://github.com/mubdiulhossain">GitHub</a></li>
@@ -51,37 +51,85 @@
         <a class="feature" href="https://github.com/mubdiulhossain/media_ui_control_detector" target="_blank" rel="noopener">
           <p class="kind">Production / Proprietary</p>
           <h3>Media UI Control Detection</h3>
-          <p>YOLO detector for streaming media controls across desktop, Android, and Apple devices.</p>
+          <p>Finds media player controls on screen so an external remote can operate any streaming app hands-free. 98.5% mAP50 across 14 control classes.</p>
+          <ul class="chips"><li>Python</li><li>PyTorch</li><li>Ultralytics YOLO</li><li>ONNX</li><li>TFLite</li><li>OpenCV</li></ul>
+          <span class="go">Read the case study</span>
         </a>
         <a class="feature" href="https://github.com/mubdiulhossain/hand_gesture_classification/" target="_blank" rel="noopener">
           <p class="kind">Production / Proprietary</p>
           <h3>Dynamic Hand Gesture Classification</h3>
-          <p>Recognizes dynamic hand gestures from camera hand tracking, from data collection tools to on-device deployment.</p>
+          <p>Lets people control a hardware product hands-free with hand gestures, running on mobile and embedded devices. 97.44% fold accuracy, 95.4% macro F1.</p>
+          <ul class="chips"><li>Python</li><li>PyTorch</li><li>MediaPipe</li><li>ONNX</li><li>TFLite</li><li>Flutter</li></ul>
+          <span class="go">Read the case study</span>
         </a>
         <a class="feature" href="https://github.com/mubdiulhossain/MyRIA_Mobile" target="_blank" rel="noopener">
           <p class="kind">Research demo</p>
           <h3>mRIA, mobile retinal image analysis</h3>
           <p>Award-winning Android app for on-device diabetic retinopathy screening.</p>
+          <ul class="chips"><li>Kotlin</li><li>Java</li><li>TensorFlow Lite</li><li>OpenCV</li><li>Chaquopy</li></ul>
+          <span class="go">View on GitHub</span>
         </a>
       </div>
     </section>
 
     <section class="block" id="skills">
-      <div class="block-head"><h2>Skills</h2></div>
-      <dl>
-        <dt>Languages</dt>
-        <dd>Python, C++, C, Java, Kotlin, Dart, PHP, JavaScript, SQL, Lua</dd>
-        <dt>Machine learning</dt>
-        <dd>PyTorch, TensorFlow, Keras, Scikit-learn, XGBoost, Ultralytics YOLO, OpenCV, MediaPipe, Sentence-Transformers, FAISS, llama.cpp</dd>
-        <dt>Models and methods</dt>
-        <dd>CNNs, ResNet50-UNet, YOLO, temporal convolutional networks, logistic regression, gradient boosting, detection, segmentation, classification, feature engineering, model evaluation</dd>
-        <dt>Data</dt>
-        <dd>Data collection, curation, annotation, and auditing; NumPy, Pandas, Matplotlib, Seaborn, Jupyter, Google Colab, Conda</dd>
-        <dt>Deployment and edge</dt>
-        <dd>TensorFlow Lite, ONNX, ONNX Runtime, RKNN Toolkit, INT8 and float16 quantization, Embedded Linux, Android, iOS, Flutter, Chaquopy</dd>
-        <dt>Backend and tools</dt>
-        <dd>Laravel, Flask, REST APIs, MySQL, PostgreSQL, AJAX, HTML, Bootstrap, PyQt5, ADB and scrcpy, Docker, Git, Linux, Windows, macOS</dd>
-      </dl>
+      <div class="block-head"><h2>Technical arsenal</h2></div>
+      <div class="arsenal">
+        <div class="group">
+          <h3>Languages</h3>
+          <ul class="items"><li>Python</li><li>C++</li><li>C</li><li>Java</li><li>Kotlin</li><li>Dart</li><li>PHP</li><li>JavaScript</li><li>SQL</li><li>Lua</li></ul>
+        </div>
+        <div class="group">
+          <h3>Machine learning</h3>
+          <ul class="items"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Scikit-learn</li><li>XGBoost</li><li>Ultralytics YOLO</li><li>OpenCV</li><li>MediaPipe</li><li>Sentence-Transformers</li><li>FAISS</li><li>llama.cpp</li></ul>
+        </div>
+        <div class="group">
+          <h3>Models and methods</h3>
+          <ul class="items"><li>CNNs</li><li>ResNet50-UNet</li><li>YOLO</li><li>Temporal convolutional networks</li><li>Logistic regression</li><li>Gradient boosting</li><li>Detection</li><li>Segmentation</li><li>Classification</li><li>Feature engineering</li><li>Model evaluation</li></ul>
+        </div>
+        <div class="group">
+          <h3>Data</h3>
+          <ul class="items"><li>Data collection</li><li>Curation</li><li>Annotation</li><li>Auditing</li><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Seaborn</li><li>Jupyter</li><li>Google Colab</li><li>Conda</li></ul>
+        </div>
+        <div class="group">
+          <h3>Deployment and edge</h3>
+          <ul class="items"><li>TensorFlow Lite</li><li>ONNX</li><li>ONNX Runtime</li><li>RKNN Toolkit</li><li>INT8 and float16 quantization</li><li>Embedded Linux</li><li>Android</li><li>iOS</li><li>Flutter</li><li>Chaquopy</li></ul>
+        </div>
+        <div class="group">
+          <h3>Backend and tools</h3>
+          <ul class="items"><li>Laravel</li><li>Flask</li><li>REST APIs</li><li>MySQL</li><li>PostgreSQL</li><li>AJAX</li><li>HTML</li><li>Bootstrap</li><li>PyQt5</li><li>ADB and scrcpy</li><li>Docker</li><li>Git</li><li>Linux</li><li>Windows</li><li>macOS</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="experience">
+      <div class="block-head"><h2>Experience</h2></div>
+      <ol class="roles">
+        <li class="role">
+          <p class="dates">2026</p>
+          <div>
+            <h3>R&amp;D Engineer, Machine Learning</h3>
+            <p class="org">Smart consumer hardware company, Bangladesh</p>
+            <ul><li>Architected end-to-end computer vision and AI pipelines for smart consumer hardware.</li><li>Built data collection, curation, and auditing tools for model training and fine-tuning.</li><li>Led two model training projects from scratch in five months, with 23,000+ collected samples.</li><li>Integrated models on embedded hardware, Linux, Android, iOS, and Windows.</li></ul>
+          </div>
+        </li>
+        <li class="role">
+          <p class="dates">February 2022 to March 2024</p>
+          <div>
+            <h3>Research Assistant (Machine Learning and Mobile App Development)</h3>
+            <p class="org">Multimedia University, Malaysia</p>
+            <ul><li>Lead researcher and developer of mRIA, an award-winning Android app for diabetic retinopathy screening.</li><li>Proposed three medical image segmentation methods for blood vessels, the optic disc, and diabetic retinopathy lesions.</li><li>Published 3 Scopus-indexed papers and received 4 awards, in collaboration with Universiti Kebangsaan Malaysia and its hospital.</li><li>Fully funded by the Ministry of Higher Education (FRGS), Malaysia.</li></ul>
+          </div>
+        </li>
+        <li class="role">
+          <p class="dates">March 2021 to October 2021</p>
+          <div>
+            <h3>Intern Software Developer</h3>
+            <p class="org">Software company, Malaysia</p>
+            <ul><li>Led a team of four on the backend of a customer relationship management (CRM) system built with Laravel.</li><li>Designed three APIs for data visualization analytics across 2,000+ users and processed 35 analytical metrics on product growth.</li></ul>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <section class="block" id="recognition">
@@ -96,15 +144,32 @@
     </section>
 
     <section class="block" id="contact">
-      <h2>Contact</h2>
-      <ul class="plain">
-        <li><a href="mailto:hossainmubdiul@gmail.com">hossainmubdiul@gmail.com</a></li>
-        <li><a href="https://www.linkedin.com/in/mubdiul/">linkedin.com/in/mubdiul</a></li>
-        <li><a href="https://github.com/mubdiulhossain">github.com/mubdiulhossain</a></li>
-      </ul>
+      <div class="contact-card">
+        <div>
+          <h2>Get in touch</h2>
+          <p>Open to machine learning and data science roles. Email is the quickest way to reach out.</p>
+          <p class="email">hossainmubdiul@gmail.com</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="mailto:hossainmubdiul@gmail.com">Send an email</a>
+          <button class="btn" type="button" data-copy="hossainmubdiul@gmail.com">Copy email</button>
+          <a class="btn" href="https://www.linkedin.com/in/mubdiul/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/mubdiulhossain" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
     </section>
   </main>
   <footer>© 2026 Mubdiul Hossain</footer>
 </div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var text = b.getAttribute('data-copy');
+    var done = function () { var old = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = old; }, 1600); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done, function () { window.prompt('Copy the email address:', text); }); }
+    else { window.prompt('Copy the email address:', text); }
+  });
+});
+</script>
 </body>
 </html>
